@@ -21,3 +21,17 @@ This is a simple Python script that prompts the user to enter their age, tries t
 
 
 This Python program prints the message   "Emma's room!!!Keep out!!" ten times 
+
+**while_loop.py**
+
+This is a classic  while loop demo. Here’s what it does, step by step:
+
+1.hippos starts at 0 and answer is initialized to "y" so the loop runs at least once.
+2.Every time the loop body executes:
+
+    It adds 1 to the hippo count.
+    It prints the current total (e.g. 1 balancing hippos!, 2 balancing hippos!, …).
+    It asks the user whether to continue.
+
+3.The loop keeps repeating only while the user types exactly "y".
+4.Any other input (n, no, empty string, etc.) makes the condition answer == "y" false and the loop ends.
