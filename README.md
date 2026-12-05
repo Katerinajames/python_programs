@@ -27,6 +27,7 @@ This Python program prints the message   "Emma's room!!!Keep out!!" ten times
 This is a classic  while loop demo. Here’s what it does, step by step:
 
 1.hippos starts at 0 and answer is initialized to "y" so the loop runs at least once.
+
 2.Every time the loop body executes:
 
     It adds 1 to the hippo count.
