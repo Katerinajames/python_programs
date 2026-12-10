@@ -36,3 +36,10 @@ This is a classic  while loop demo. Here’s what it does, step by step:
 
 3.The loop keeps repeating only while the user types exactly "y".
 4.Any other input (n, no, empty string, etc.) makes the condition answer == "y" false and the loop ends.
+
+**animal_quiz.py **
+
+A simple Python quiz game where users guess the correct animal based on the given questions.
+
+
+
