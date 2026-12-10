@@ -54,8 +54,6 @@ A simple Python program that calculates the total number of seconds for a given 
 
 
 
-
-
 **password_picker.py**
 
  A simple Python program that generates random, human-readable passwords by combining adjectives, nouns, numbers, and special characters.
