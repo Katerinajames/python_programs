@@ -41,5 +41,10 @@ This is a classic  while loop demo. Here’s what it does, step by step:
 
 A simple Python quiz game where users guess the correct animal based on the given questions.
 
+**seconds_per_day.py**
+
+A simple Python program that calculates and prints the number of  seconds in a day 
+
+
 
 
