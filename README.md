@@ -52,11 +52,6 @@ A simple Python program that calculates and prints the number of  seconds in a d
 A simple Python program that calculates the total number of seconds for a given number of days, using the function `seconds(days)`.
 
 
-Example:
-```python
-print(seconds(7))  # Output: 604800
-
-
 
 
 
