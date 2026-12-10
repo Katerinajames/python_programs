@@ -56,6 +56,11 @@ Example:
 ```python
 print(seconds(7))  # Output: 604800
 
+
+
+
+
+
 **password_picker.py**
 
  A simple Python program that generates random, human-readable passwords by combining adjectives, nouns, numbers, and special characters.
