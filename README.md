@@ -67,5 +67,24 @@ A simple Python program that calculates the total number of seconds for a given 
 
 
 
+**Parking Charging Place Checker**
+
+A simple Python program that checks whether a parking space is a charging place based on a specific rule.
+
+## Description
+
+The program asks the user for two positive integers:
+- `k`
+- the parking place number (`parking_place`)
+
+It then checks if the parking place satisfies the following condition:
+
+- The place number is divisible by `k`
+- **and** it is **not** divisible by `k + 1`
+
+If the condition is true, the program prints `Yes`, otherwise it prints `No`.
+
+
+
 
 
