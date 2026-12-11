@@ -2,24 +2,24 @@ while True:
     try:
         k = int(input("Enter a number (k): "))
         if k <= 0:
-            print("Το k πρέπει να είναι θετικός ακέραιος. Δοκίμασε ξανά.")
+            print("k should be a positive integer. Try again.")
             continue
         break
     except ValueError:
-        print("Πρέπει να δώσεις ακέραιο αριθμό. Δοκίμασε ξανά.")
+        print("You should enter a positive integer. Try again.")
 
 while True:
     try:
         parking_place = int(input("Enter parking place number: "))
         if parking_place <= 0:
-            print("Ο αριθμός θέσης πρέπει να είναι θετικός ακέραιος. Δοκίμασε ξανά.")
+            print("The parking place number must be a positive integer. Try again.")
             continue
         break
     except ValueError:
-        print("Πρέπει να δώσεις ακέραιο αριθμό. Δοκίμασε ξανά.")
+        print("You should enter a positive integer. Try again.")
 
-# Έλεγχος θέσης φόρτισης
+# Check if it is a charging place
 if parking_place % k == 0 and parking_place % (k + 1) != 0:
-    print("Yes")   # Είναι θέση φόρτισης
+    print("Yes")
 else:
     print("No")
