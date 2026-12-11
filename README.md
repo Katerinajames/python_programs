@@ -86,5 +86,47 @@ If the condition is true, the program prints `Yes`, otherwise it prints `No`.
 
 
 
+# Employee Payroll Hierarchy (Python OOP Example)
+
+A classic object-oriented programming example demonstrating **inheritance**, **polymorphism**, and **abstract methods** in Python.
+
+## Class Hierarchy
+
+Employee (abstract base) ├── SalariedEmployee ├── HourlyEmployee ├── CommissionEmployee │ └── BasePlusCommissionEmployee
+
+
+### Classes
+
+| Class                        | Description                                      | Earnings Calculation                  |
+|-----------------------------|--------------------------------------------------|---------------------------------------|
+| `Employee`                  | Abstract base class                              | Not implemented                       |
+| `SalariedEmployee`          | Fixed weekly salary                              | `salary`                              |
+| `HourlyEmployee`            | Paid by the hour (with overtime)                 | wage × hours (1.5× after 40 hours)    |
+| `CommissionEmployee`        | Paid by commission on sales                      | `gross_sales × commission_rate`       |
+| `BasePlusCommissionEmployee`| Base salary + commission                         | `base_salary + (sales × rate)`        |
+
+## Features
+
+- Proper inheritance and method overriding
+- Input validation with clear error messages
+- Polymorphism (processing different employee types uniformly)
+- Clean getters / setters
+- Readable string representation (`__str__`)
+
+
+Requirements
+
+    Python 3.6+
+
+License
+
+Free to use for educational purposes.
+
+
+
+
+
+
+
 
 
